@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mariam & Robert Wedding</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<section class="wedding-page">
+
+    <div class="hero-section">
+        <div class="hero-photo">
+            <img src="images/hero.jpg" alt="Mariam and Robert">
+        </div>
+
+        <div class="hero-content">
+            <div class="cross">✦</div>
+            <p class="small-title">The Wedding Of</p>
+
+            <h1>
+                Mariam
+                <span>&</span>
+                Robert
+            </h1>
+
+            <div class="divider"></div>
+
+            <p class="date">6 June 2026</p>
+            <p class="location">Yerevan, Armenia</p>
+
+            <p class="intro-text">
+                With love, joy, and the blessing of our families,<br>
+                we invite you to celebrate our wedding day.
+            </p>
+
+            <a href="#details" class="main-btn">View Details</a>
+        </div>
+    </div>
+
+    <div class="countdown-section">
+        <h2>We Are Waiting For This Day</h2>
+
+        <div class="countdown-grid">
+            <div class="countdown-card">
+                <strong>120</strong>
+                <span>Days</span>
+            </div>
+
+            <div class="countdown-card">
+                <strong>08</strong>
+                <span>Hours</span>
+            </div>
+
+            <div class="countdown-card">
+                <strong>34</strong>
+                <span>Minutes</span>
+            </div>
+
+            <div class="countdown-card">
+                <strong>12</strong>
+                <span>Seconds</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="details-section" id="details">
+        <div class="detail-card">
+            <div class="detail-icon">⛪</div>
+            <h3>Wedding Ceremony</h3>
+            <p>Saint Gregory the Illuminator Cathedral</p>
+            <strong>16:00</strong>
+            <p>Yervand Kochar St, Yerevan</p>
+            <a href="https://maps.app.goo.gl/3zejW7NyHW9BxajX9" target="_blank" class="small-btn">Open Map</a>
+        </div>
+
+        <div class="detail-card">
+            <div class="detail-icon">🍷</div>
+            <h3>Wedding Reception</h3>
+            <p>Astafyan Hall</p>
+            <strong>17:00</strong>
+            <p>Jrvezh, 2nd district 6/10</p>
+            <a href="https://maps.app.goo.gl/Ebjs6PTaBQv8b6PWA" target="_blank" class="small-btn">Open Map</a>
+        </div>
+    </div>
+
+    <div class="rsvp-section">
+        <h2>Will You Join Us?</h2>
+
+        <form class="rsvp-form">
+            <input type="hidden" name="form-name" value="wedding-rsvp">
+
+            <input type="text" name="name" placeholder="Your Name" required>
+
+            <input type="number" name="guests" placeholder="Number Of Guests" min="1" required>
+
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+
+            <input type="text" name="message" placeholder="Message Optional">
+
+            <button type="submit">Send ✉</button>
+        </form>
+    </div>
+
+    <footer class="footer">
+        <h2>Mariam & Robert</h2>
+        <p>
+            Thank you for being part of our story.<br>
+            See you on 6 June 2026.
+        </p>
+    </footer>
+
+</section>
+<script src="script.js"></script>
+</body>
+</html>

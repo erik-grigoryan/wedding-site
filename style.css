@@ -1,0 +1,418 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Cormorant Garamond", serif;
+    background: #efe2cb;
+    color: #3b2a20;
+}
+
+.wedding-page {
+    width: 100%;
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 28px;
+    background:
+            radial-gradient(circle at top left, rgba(255, 255, 255, 0.7), transparent 35%),
+            linear-gradient(180deg, #fbf1df 0%, #f3e3c7 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.wedding-page::before,
+.wedding-page::after {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    background: radial-gradient(circle, rgba(196, 154, 92, 0.18), transparent 65%);
+    pointer-events: none;
+}
+
+.wedding-page::before {
+    top: 0;
+    right: 0;
+}
+
+.wedding-page::after {
+    bottom: 0;
+    left: 0;
+}
+
+.hero-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 34px;
+    align-items: center;
+    padding: 18px;
+    border: 1px solid rgba(184, 139, 74, 0.35);
+    background: rgba(255, 248, 235, 0.65);
+    position: relative;
+    z-index: 2;
+}
+
+.hero-photo {
+    border: 2px solid rgba(176, 128, 58, 0.45);
+    border-radius: 28px 28px 4px 4px;
+    padding: 8px;
+    background: #f8ebd4;
+    position: relative;
+}
+
+.hero-photo img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    display: block;
+    border-radius: 22px 22px 2px 2px;
+}
+
+.hero-content {
+    text-align: center;
+    padding: 24px 12px;
+}
+
+.cross {
+    font-size: 34px;
+    color: #b68b45;
+    margin-bottom: 16px;
+}
+
+.small-title {
+    font-family: "Cinzel", serif;
+    font-size: 15px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #6e5845;
+    margin-bottom: 12px;
+}
+
+.hero-content h1 {
+    font-size: clamp(56px, 8vw, 92px);
+    line-height: 0.9;
+    font-weight: 600;
+    color: #3b251d;
+}
+
+.hero-content h1 span {
+    display: block;
+    font-size: 44px;
+    color: #b68b45;
+    margin: 10px 0;
+}
+
+.divider {
+    width: 160px;
+    height: 1px;
+    background: rgba(182, 139, 69, 0.55);
+    margin: 28px auto;
+    position: relative;
+}
+
+.divider::after {
+    content: "✦";
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #f7ead2;
+    padding: 0 10px;
+    color: #b68b45;
+}
+
+.date {
+    font-family: "Cinzel", serif;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.location {
+    font-family: "Montserrat", sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-top: 4px;
+}
+
+.intro-text {
+    font-size: 17px;
+    line-height: 1.5;
+    margin: 28px 0;
+}
+
+.main-btn,
+.small-btn,
+.rsvp-form button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 44px;
+    padding: 12px 34px;
+    border: 1px solid #b68b45;
+    background: rgba(255, 248, 235, 0.55);
+    color: #6a4524;
+    font-family: "Cinzel", serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.main-btn:hover,
+.small-btn:hover,
+.rsvp-form button:hover {
+    background: #b68b45;
+    color: #fff8eb;
+}
+
+.countdown-section,
+.details-section,
+.rsvp-section,
+.footer {
+    position: relative;
+    z-index: 2;
+}
+
+.countdown-section {
+    margin-top: 24px;
+    padding: 28px;
+    border: 1px solid rgba(184, 139, 74, 0.35);
+    background: rgba(255, 248, 235, 0.55);
+    text-align: center;
+}
+
+.countdown-section h2,
+.rsvp-section h2 {
+    font-family: "Cinzel", serif;
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+}
+
+.countdown-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.countdown-card {
+    padding: 20px 14px;
+    border: 1px solid rgba(184, 139, 74, 0.45);
+    background: rgba(255, 252, 245, 0.6);
+}
+
+.countdown-card strong {
+    display: block;
+    font-size: 34px;
+    color: #b68b45;
+    font-weight: 600;
+}
+
+.countdown-card span {
+    font-family: "Cinzel", serif;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.details-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-top: 18px;
+}
+
+.detail-card {
+    padding: 36px 26px;
+    border: 1px solid rgba(184, 139, 74, 0.35);
+    background: rgba(255, 248, 235, 0.6);
+    text-align: center;
+}
+
+.detail-icon {
+    font-size: 42px;
+    color: #b68b45;
+    margin-bottom: 16px;
+}
+
+.detail-card h3 {
+    font-family: "Cinzel", serif;
+    font-size: 21px;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.detail-card p {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.detail-card strong {
+    display: block;
+    font-size: 24px;
+    color: #7d4d27;
+    margin: 10px 0;
+}
+
+.small-btn {
+    min-height: 36px;
+    padding: 8px 22px;
+    margin-top: 12px;
+    font-size: 11px;
+}
+
+.rsvp-section {
+    margin-top: 22px;
+    padding: 38px 28px;
+    background:
+            linear-gradient(rgba(54, 30, 18, 0.9), rgba(54, 30, 18, 0.9)),
+            radial-gradient(circle at bottom right, rgba(255, 220, 160, 0.25), transparent 45%);
+    border: 1px solid rgba(184, 139, 74, 0.75);
+    color: #fff4df;
+    text-align: center;
+}
+
+.rsvp-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.rsvp-form input {
+    width: 100%;
+    height: 44px;
+    padding: 0 16px;
+    border: 1px solid rgba(220, 178, 104, 0.65);
+    background: rgba(255, 255, 255, 0.04);
+    color: #fff8eb;
+    font-family: "Montserrat", sans-serif;
+    font-size: 12px;
+    outline: none;
+}
+
+.rsvp-form input::placeholder {
+    color: rgba(255, 248, 235, 0.75);
+    text-transform: uppercase;
+}
+
+.rsvp-form button {
+    grid-column: 1 / -1;
+    width: fit-content;
+    min-width: 210px;
+    margin: 8px auto 0;
+    background: #d7a34e;
+    color: #fff8eb;
+}
+
+.footer {
+    text-align: center;
+    padding: 28px 16px 8px;
+}
+
+.footer h2 {
+    font-family: "Cinzel", serif;
+    font-size: 24px;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    font-size: 17px;
+    line-height: 1.45;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .wedding-page {
+        padding: 16px;
+    }
+
+    .hero-section {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .hero-photo img {
+        height: 460px;
+    }
+
+    .hero-content {
+        padding: 18px 8px 26px;
+    }
+
+    .countdown-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .details-section {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    .wedding-page {
+        padding: 10px;
+    }
+
+    .hero-section,
+    .countdown-section,
+    .detail-card,
+    .rsvp-section {
+        padding: 20px 14px;
+    }
+
+    .hero-photo img {
+        height: 390px;
+    }
+
+    .hero-content h1 {
+        font-size: 58px;
+    }
+
+    .hero-content h1 span {
+        font-size: 34px;
+    }
+
+    .intro-text {
+        font-size: 15px;
+    }
+
+    .countdown-grid {
+        gap: 10px;
+    }
+
+    .countdown-card {
+        padding: 16px 8px;
+    }
+
+    .countdown-card strong {
+        font-size: 28px;
+    }
+
+    .rsvp-form {
+        grid-template-columns: 1fr;
+    }
+
+    .main-btn,
+    .small-btn,
+    .rsvp-form button {
+        width: 100%;
+    }
+}
